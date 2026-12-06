@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
 <title>Metin2 Multitool: run your whole Metin2 server from one window</title>
 <meta name="description" content="One Windows app for Metin2 server owners: in-game notices, cheat and gold-seller detection, economy, backups, a Discord bot, item and quest editors. Works over SSH on any VPS.">
 <meta property="og:title" content="Metin2 Multitool">
@@ -14,7 +15,7 @@
 <link rel="icon" href="assets/icon/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/icon/apple-touch-180.png">
 <link rel="preload" href="fonts/Montserrat.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -59,7 +60,7 @@
     <ul class="trust">
       <li><svg class="ic"><use href="#i-check"/></svg>Linux and FreeBSD hosts</li>
       <li><svg class="ic"><use href="#i-check"/></svg>No Docker needed</li>
-      <li><svg class="ic"><use href="#i-check"/></svg>No telemetry</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>Two PCs per licence</li>
     </ul>
   </div>
   <div class="hero-art" aria-hidden="true">
@@ -243,7 +244,7 @@
   <div class="faq-list">
     <details class="reveal"><summary>Do I need Docker?</summary><p>No. It works with your hosted server over SSH, on Linux or FreeBSD. Docker is only an optional local test setup.</p></details>
     <details class="reveal"><summary>Will it work with my serverfiles?</summary><p>It supports the common public Metin2 serverfiles and clients. If something isn't supported, the app tells you instead of guessing.</p></details>
-    <details class="reveal"><summary>Is my data sent anywhere?</summary><p>No. The app only talks to your own server. No account, no telemetry.</p></details>
+    <details class="reveal"><summary>Is my data sent anywhere?</summary><p>Server tools connect to the server you configure. Activation and licence checks contact our licence service. See the <a href="privacy.html">privacy policy</a> for the data involved.</p></details>
     <details class="reveal"><summary>Can my GMs use it?</summary><p>Yes. Give each one a role, and every change they make is logged.</p></details>
     <details class="reveal"><summary>How do I get it?</summary><p>Join the <a href="https://discord.gg/6Bmt2J8zsm" target="_blank" rel="noopener">Discord</a> to follow development. Early access is announced there first.</p></details>
   </div>
@@ -258,11 +259,26 @@
     <a class="btn btn-big" href="https://discord.gg/6Bmt2J8zsm" id="beta-link" target="_blank" rel="noopener">Join the Discord</a>
   </div>
 </section>
+<section class="access" id="pricing" aria-labelledby="pricing-title" hidden>
+  <div class="access-card">
+    <h2 id="pricing-title">Pricing</h2>
+    <p>Checkout is not available yet. Read the <a href="terms.html">licence terms</a> or see <a href="activation.html">how activation works</a>.</p>
+    <button class="btn btn-big" type="button" disabled>Buy</button>
+  </div>
+</section>
 </main>
 
 <footer>
   <p><img src="assets/icon/icon-512.png" alt="" width="20" height="20"> Metin2 Multitool &middot; 2026</p>
   <p class="foot-links"><a href="https://discord.gg/6Bmt2J8zsm" target="_blank" rel="noopener">Discord</a><a href="https://www.tiktok.com/@metin2multitool" target="_blank" rel="noopener">TikTok</a></p>
+  <nav class="foot-legal" aria-label="Legal and support">
+    <a href="terms.html">Terms / EULA</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="cookies.html">Cookies</a>
+    <a href="refunds.html">Refunds &amp; withdrawal</a>
+    <a href="activation.html">Licensing &amp; activation</a>
+    <a href="legal.html">Legal notice &amp; contact</a>
+  </nav>
   <p class="fine">Metin2 Multitool is not affiliated with Gameforge or Webzen.</p>
 </footer>
 
@@ -273,6 +289,7 @@
   <video id="lightbox-video" controls playsinline></video>
 </dialog>
 
-<script src="app.js?v=5" defer></script>
+<script src="site-config.js?v=1" defer></script>
+<script src="app.js?v=6" defer></script>
 </body>
 </html>

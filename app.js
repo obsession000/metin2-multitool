@@ -3,6 +3,9 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
+  const pricing = $("#pricing");
+  if (pricing && window.M2MT_SITE_CONFIG?.showPricing === true) pricing.hidden = false;
+
   // Nav state, mobile CTA, active section link
   const nav = $(".nav"), mcta = $(".mobile-cta"), access = $("#access");
   const onScroll = () => {
@@ -134,7 +137,8 @@
       const a = document.createElement("a");
       a.className = "tt-card"; a.href = v.url; a.target = "_blank"; a.rel = "noopener";
       const img = document.createElement("img");
-      img.src = v.cover || "assets/icon/icon-512.png"; img.alt = ""; img.loading = "lazy";
+      const cover = /^assets\/tiktok\/[a-z0-9_-]+\.(jpg|jpeg|png|webp)$/i.test(v.cover || "") ? v.cover : "assets/icon/icon-512.png";
+      img.src = cover; img.alt = ""; img.loading = "lazy";
       const cap = document.createElement("span"); cap.className = "tt-cap"; cap.textContent = v.title || "Watch on TikTok";
       if (v.date) { const d = document.createElement("small"); d.textContent = new Date(v.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }); cap.appendChild(d); }
       a.append(img, cap); row.appendChild(a);

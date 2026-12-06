@@ -193,6 +193,29 @@ details p{padding:0 24px 20px;color:var(--muted)}
 footer{padding:40px var(--pad) 50px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);border-top:1px solid var(--line);font-size:.88rem}
 footer p{display:flex;align-items:center;gap:8px}
 footer img{border-radius:5px}
+.foot-legal{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:2px;flex-basis:100%}
+.foot-legal a,.policy-header>a{display:inline-flex;align-items:center;min-height:44px}
+.foot-legal a:hover,.foot-legal a[aria-current="page"],.policy-header>a:hover{color:var(--text);text-decoration:underline;text-underline-offset:.2em}
+.foot-legal a:focus-visible,.policy-page a:focus-visible{outline:2px solid var(--accent2);outline-offset:3px;border-radius:3px}
+
+.policy-header{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px var(--pad);border-bottom:1px solid var(--line);background:var(--nav)}
+.policy-header>a{gap:10px}
+.policy-header .brand span{display:inline}
+.policy-main{width:min(100% - 32px,840px);margin:clamp(24px,6vw,72px) auto;display:grid;gap:24px}
+.policy-card{min-width:0;padding:clamp(19px,5vw,52px);border:1px solid var(--line);border-radius:var(--r);background:var(--win);line-height:1.75;overflow-wrap:anywhere;scroll-margin-top:12px}
+.policy-card h1,.policy-card .policy-title{font-size:clamp(1.95rem,5vw,3rem);font-weight:800;margin:0 0 12px}
+.policy-card h2{font-size:clamp(1.25rem,3vw,1.55rem);margin:1.35em 0 .45em;line-height:1.3}
+.policy-card p,.policy-card ul,.policy-card ol,.policy-list dd{margin-bottom:.8em}
+.policy-card ul,.policy-card ol{padding-inline-start:1.4em}
+.policy-card li+li{margin-top:.45em}
+.policy-card a,#pricing p a{color:var(--accent2);text-decoration:underline;text-underline-offset:.18em}
+.policy-date{color:var(--muted);font-size:.875rem}
+.policy-list dt{font-weight:750;margin-top:.85em}
+.policy-list dd{margin-inline:0;color:var(--text)}
+.policy-note{border-left:3px solid var(--accent);border-radius:6px;background:var(--rowalt);padding:16px;margin-block:1em}
+.policy-note p:last-child{margin-bottom:0}
+.policy-footer{padding-bottom:32px}
+#pricing .btn:disabled{cursor:not-allowed;background:var(--raised);color:var(--muted);box-shadow:none;transform:none;filter:none;border:1px solid var(--line2)}
 
 .mobile-cta{display:none}
 
