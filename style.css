@@ -239,3 +239,4 @@ dialog .close{position:absolute;top:-14px;right:-14px;width:42px;height:42px;bor
   .toast{opacity:1;transform:none}
   #embers{display:none}
 }
+details a{color:var(--accent2);text-decoration:underline}
