@@ -125,6 +125,23 @@
     });
   }));
 
+  // Latest TikToks from assets/tiktok.json (newest first); section stays hidden while empty
+  const tt = $("#tiktok"), row = $("#tt-row");
+  if (tt && row) fetch("assets/tiktok.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : []).then((list) => {
+    if (!Array.isArray(list) || !list.length) return;
+    list.slice().sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 8).forEach((v) => {
+      if (!/^https:\/\/www\.tiktok\.com\/@metin2multitool\/video\/\d+$/.test(v.url || "")) return;
+      const a = document.createElement("a");
+      a.className = "tt-card"; a.href = v.url; a.target = "_blank"; a.rel = "noopener";
+      const img = document.createElement("img");
+      img.src = v.cover || "assets/icon/icon-512.png"; img.alt = ""; img.loading = "lazy";
+      const cap = document.createElement("span"); cap.className = "tt-cap"; cap.textContent = v.title || "Watch on TikTok";
+      if (v.date) { const d = document.createElement("small"); d.textContent = new Date(v.date + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }); cap.appendChild(d); }
+      a.append(img, cap); row.appendChild(a);
+    });
+    if (row.children.length) tt.hidden = false;
+  }).catch(() => {});
+
   // Embers
   const c = $("#embers");
   if (!c || reduce) return;

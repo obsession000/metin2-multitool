@@ -130,6 +130,12 @@ section{padding:120px var(--pad)}
 .more-link{margin-left:12px;color:var(--accent2);font-weight:600;font-size:.92rem;text-decoration:none}
 .more-link:hover{text-decoration:underline}
 .foot-links{gap:18px!important}
+.tt-row{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 20px;scrollbar-width:none}
+.tt-card{flex:none;width:180px;scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line2);background:var(--raised);text-decoration:none;color:var(--text);transition:transform .25s var(--ease),border-color .25s}
+.tt-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.tt-card img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
+.tt-cap{position:absolute;left:0;right:0;bottom:0;padding:36px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700;font-size:.85rem;line-height:1.25}
+.tt-cap small{display:block;color:var(--muted);font-weight:600;font-size:.72rem;margin-top:2px}
 .foot-links a{color:var(--muted);text-decoration:none}
 .foot-links a:hover{color:var(--text,#fff)}
 .round{width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:var(--raised);font-size:1.1rem;transition:border-color .2s,background .2s}
