@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metin2 Multitool: run your whole Metin2 server from one window</title>
+<meta name="description" content="One Windows app for Metin2 server owners: in-game notices, cheat and gold-seller detection, economy, backups, a Discord bot, item and quest editors. Works over SSH on any VPS.">
+<meta property="og:title" content="Metin2 Multitool">
+<meta property="og:description" content="Run your whole Metin2 server from one window.">
+<meta property="og:image" content="assets/icon/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#16191E">
+<link rel="icon" href="assets/icon/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/icon/apple-touch-180.png">
+<link rel="preload" href="fonts/Montserrat.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 4a4 4 0 0 1 0 8M22 21a7 7 0 0 0-4-6.3"/></symbol>
+  <symbol id="i-ask" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></symbol>
+</svg>
+<canvas id="embers" aria-hidden="true"></canvas>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top"><img src="assets/icon/icon-512.png" alt="" width="32" height="32"><span>Metin2 Multitool</span></a>
+  <nav aria-label="Sections">
+    <a href="#features">Features</a>
+    <a href="#demos">Demos</a>
+    <a href="#tools">All tools</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-small" href="#access">Get early access</a>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <a class="pill" href="#access"><span class="dot"></span>Free beta for server owners</a>
+    <h1><span class="line">Your whole Metin2 server.</span><span class="line glow">One window.</span></h1>
+    <p class="lead">Notices, cheaters, backups, items and quests. One Windows app that talks to your VPS over SSH.</p>
+    <div class="cta">
+      <a class="btn" href="#access">Get early access</a>
+      <button class="btn btn-ghost" type="button" data-video="03-app-tour"><svg class="ic"><use href="#i-play"/></svg>Watch the 30 s tour</button>
+    </div>
+    <ul class="trust">
+      <li><svg class="ic"><use href="#i-check"/></svg>Linux and FreeBSD hosts</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>No Docker needed</li>
+      <li><svg class="ic"><use href="#i-check"/></svg>No telemetry</li>
+    </ul>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="window">
+      <div class="window-bar"><i></i><i></i><i></i><span>Metin2 Multitool</span></div>
+      <img src="assets/tools/home.png" alt="" width="1220" height="820">
+    </div>
+    <picture>
+      <source srcset="assets/hero/hero-anim.webp" type="image/webp">
+      <img class="hero-char" src="assets/hero/hero-still.png" alt="">
+    </picture>
+    <div class="aura"></div>
+    <div class="toast t1"><span class="tag bad">High</span><b>Gold seller flagged</b><small>MuleOne · shared HWID</small></div>
+    <div class="toast t2"><span class="tag ok">Done</span><b>Backup finished</b><small>account, player, log</small></div>
+    <div class="toast t3"><span class="tag info">Sent</span><b>Notice to all channels</b><small>Double EXP weekend starts now!</small></div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="swap-strip" aria-label="What it replaces">
+  <div class="old">
+    <span>Navicat</span><span>HeidiSQL</span><span>PuTTY</span><span>WinSCP</span><span>EterNexus</span><span>dump_proto</span><span>cron jobs</span>
+  </div>
+  <div class="arrow" aria-hidden="true"></div>
+  <div class="new"><img src="assets/icon/icon-512.png" alt="" width="40" height="40"><span>One app</span></div>
+</section>
+
+<!-- BENTO -->
+<section class="features" id="features">
+  <div class="section-head reveal">
+    <p class="eyebrow">What owners use every day</p>
+    <h2>Run the server.<br>Not six programs.</h2>
+  </div>
+  <div class="bento">
+    <article class="tile wide reveal">
+      <div class="tile-copy split">
+        <p class="kicker"><svg class="ic"><use href="#i-bolt"/></svg>Live control</p>
+        <div><h3>Talk to your players without logging in</h3>
+        <p>Notices, restart warnings, kicks and reloads in one click.</p></div>
+        <div class="notice" aria-hidden="true"><span class="type" data-text="Double EXP weekend starts now!"></span><span class="caret"></span></div>
+      </div>
+      <img class="shot" src="assets/tools/crops/home-control.webp" alt="Server status with Restart, Stop and Start" loading="lazy">
+    </article>
+    <article class="tile reveal">
+      <div class="tile-copy">
+        <p class="kicker"><svg class="ic"><use href="#i-chart"/></svg>Economy</p>
+        <h3>See inflation coming</h3>
+        <p class="stat"><span class="count" data-to="603.4">0</span>M <small>total gold, tracked over time</small></p>
+      </div>
+      <img class="shot" src="assets/tools/crops/economy-kpis.webp" alt="Economy totals and trend" loading="lazy">
+    </article>
+    <article class="tile reveal">
+      <div class="tile-copy">
+        <p class="kicker"><svg class="ic"><use href="#i-chat"/></svg>Discord bot</p>
+        <h3>Run it from your phone</h3>
+        <p>Status, players, notices and crash alerts in Discord.</p>
+      </div>
+      <img class="shot" src="assets/tools/crops/discord-setup.webp" alt="Discord bot settings" loading="lazy">
+    </article>
+    <article class="tile wide reveal">
+      <div class="tile-copy">
+        <p class="kicker"><svg class="ic"><use href="#i-eye"/></svg>Cheat detection</p>
+        <h3>Find gold sellers in one scan</h3>
+        <p>Dupes, one-way gold, shared IPs and HWIDs.</p>
+      </div>
+      <img class="shot" src="assets/tools/crops/cheat-findings.webp" alt="Cheat detection findings with High rows" loading="lazy">
+    </article>
+    <article class="tile reveal">
+      <div class="tile-copy">
+        <p class="kicker"><svg class="ic"><use href="#i-box"/></svg>Backups</p>
+        <h3>Wiped? Restore it.</h3>
+        <p>Scheduled backups, off-site copies, one-click restore.</p>
+      </div>
+      <img class="shot" src="assets/tools/crops/backups-list.webp" alt="Backup list" loading="lazy">
+    </article>
+    <article class="tile wide reveal">
+      <div class="tile-copy">
+        <p class="kicker"><svg class="ic"><use href="#i-shield"/></svg>Security check</p>
+        <h3>Find the holes before someone else does</h3>
+        <p>Firewall, exposed database, empty passwords and SSH, checked read-only.</p>
+      </div>
+      <img class="shot" src="assets/tools/crops/security-results.webp" alt="Security check results" loading="lazy">
+    </article>
+  </div>
+</section>
+
+<!-- DEMOS -->
+<section class="demos" id="demos">
+  <div class="section-head reveal">
+    <p class="eyebrow">Short demos with sound</p>
+    <h2>See it work in 20 seconds</h2>
+  </div>
+  <div class="reel" id="reel">
+    <button class="phone" data-video="01-live-server"><video muted loop playsinline preload="none" poster="assets/clips/01-live-server.jpg"><source src="assets/clips/01-live-server.webm" type="video/webm"><source src="assets/clips/01-live-server.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">In-game notices</span></button>
+    <button class="phone" data-video="04-rmt-cheat-logs"><video muted loop playsinline preload="none" poster="assets/clips/04-rmt-cheat-logs.jpg"><source src="assets/clips/04-rmt-cheat-logs.webm" type="video/webm"><source src="assets/clips/04-rmt-cheat-logs.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Catch gold sellers</span></button>
+    <button class="phone" data-video="02-discord-bot"><video muted loop playsinline preload="none" poster="assets/clips/02-discord-bot.jpg"><source src="assets/clips/02-discord-bot.webm" type="video/webm"><source src="assets/clips/02-discord-bot.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Discord bot</span></button>
+    <button class="phone" data-video="09-backups-restore"><video muted loop playsinline preload="none" poster="assets/clips/09-backups-restore.jpg"><source src="assets/clips/09-backups-restore.webm" type="video/webm"><source src="assets/clips/09-backups-restore.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Backups</span></button>
+    <button class="phone" data-video="05-economy"><video muted loop playsinline preload="none" poster="assets/clips/05-economy.jpg"><source src="assets/clips/05-economy.webm" type="video/webm"><source src="assets/clips/05-economy.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Economy</span></button>
+    <button class="phone" data-video="08-player-timeline"><video muted loop playsinline preload="none" poster="assets/clips/08-player-timeline.jpg"><source src="assets/clips/08-player-timeline.webm" type="video/webm"><source src="assets/clips/08-player-timeline.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Player timeline</span></button>
+    <button class="phone" data-video="06-item-watchlist"><video muted loop playsinline preload="none" poster="assets/clips/06-item-watchlist.jpg"><source src="assets/clips/06-item-watchlist.webm" type="video/webm"><source src="assets/clips/06-item-watchlist.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Item watchlist</span></button>
+    <button class="phone" data-video="07-item-shop-coins"><video muted loop playsinline preload="none" poster="assets/clips/07-item-shop-coins.jpg"><source src="assets/clips/07-item-shop-coins.webm" type="video/webm"><source src="assets/clips/07-item-shop-coins.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Item shop coins</span></button>
+    <button class="phone" data-video="10-security-check"><video muted loop playsinline preload="none" poster="assets/clips/10-security-check.jpg"><source src="assets/clips/10-security-check.webm" type="video/webm"><source src="assets/clips/10-security-check.mp4" type="video/mp4"></video><span class="play"><svg class="ic"><use href="#i-play"/></svg></span><span class="cap">Security check</span></button>
+  </div>
+  <div class="reel-nav">
+    <button class="round" data-dir="-1" aria-label="Previous demos">&#8592;</button>
+    <button class="round" data-dir="1" aria-label="Next demos">&#8594;</button>
+  </div>
+</section>
+
+<!-- ALL TOOLS -->
+<section class="tools" id="tools">
+  <div class="section-head reveal">
+    <p class="eyebrow">28 tools, one sidebar</p>
+    <h2>Everything else you touch</h2>
+  </div>
+  <div class="tabs reveal" role="tablist">
+    <button role="tab" aria-selected="true" data-group="server">Server</button>
+    <button role="tab" aria-selected="false" data-group="players">Players and data</button>
+    <button role="tab" aria-selected="false" data-group="game">Game data</button>
+    <button role="tab" aria-selected="false" data-group="world">World and quests</button>
+    <button role="tab" aria-selected="false" data-group="client">Client</button>
+  </div>
+  <div class="chips reveal" id="chips">
+    <div class="chip-set" data-group="server">
+      <span title="Players online, restart, stop and start">Home</span><span title="Saved hosts, passwords kept with Windows DPAPI">Connections</span><span title="Start, stop, compile, upload, follow logs">Remote Server</span><span title="Notices, kicks, reloads, crash watchdog">Live Server</span><span title="Scheduled and off-site backups, restore">Backups</span><span title="syserr, chat and hack logs in one place">Logs</span><span title="Drop and EXP events, timed announcements">Events</span><span title="Firewall, database, passwords, SSH">Security Check</span><span title="Roles and an audit log">Staff</span><span title="Status, alerts and GM commands">Discord Bot</span>
+    </div>
+    <div class="chip-set" data-group="players" hidden>
+      <span title="Accounts, characters, bans, GM levels">Database</span><span title="One player on one screen">Players</span><span title="Items, prices, coins with history">Item Shop</span><span title="Dupes, gold jumps, shared IPs and HWIDs">Cheat Detection</span><span title="Gold, items and coins over time">Economy</span>
+    </div>
+    <div class="chip-set" data-group="game" hidden>
+      <span title="Items, costumes, pets and mounts">Item Editor</span><span title="Glows and auras on gear">Item Effects</span><span title="Monster stats, drops, NPC shops">Mobs and Shops</span><span title="Server and client protos">Proto Sync</span><span title="Locale strings and quest text">Translations</span>
+    </div>
+    <div class="chip-set" data-group="world" hidden>
+      <span title="Write, compile, deploy">Quest Builder</span><span title="Plan and deploy a dungeon">Dungeon Creator</span><span title="Build and install maps">Map Builder</span><span title="Monster and NPC spawns">Spawn Manager</span>
+    </div>
+    <div class="chip-set" data-group="client" hidden>
+      <span title="Unpack, repack, edit Index">Pack Manager</span><span title="Update list and patcher">Patcher Builder</span><span title="Models and textures">Asset Studio</span><span title="Models between races">Race Converter</span>
+    </div>
+  </div>
+</section>
+
+<!-- SAFETY -->
+<section class="safety">
+  <div class="safe-grid">
+    <div class="section-head reveal">
+      <p class="eyebrow">Built not to break your server</p>
+      <h2>Nothing changes until you say so</h2>
+    </div>
+    <ul class="safe-list">
+      <li class="reveal"><svg class="ic"><use href="#i-ask"/></svg><div><b>Asks first</b><span>Every write shows what changes, SQL included.</span></div></li>
+      <li class="reveal"><svg class="ic"><use href="#i-undo"/></svg><div><b>Backs up first</b><span>Files are copied before they are replaced.</span></div></li>
+      <li class="reveal"><svg class="ic"><use href="#i-lock"/></svg><div><b>Passwords stay on your PC</b><span>Encrypted with Windows DPAPI. Never in plain text.</span></div></li>
+      <li class="reveal"><svg class="ic"><use href="#i-users"/></svg><div><b>Roles and audit log</b><span>Give GMs only what they need. See who did what.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="steps">
+  <ol class="step-list">
+    <li class="reveal"><span>1</span><div><b>Install</b><p>One installer, no admin rights.</p></div></li>
+    <li class="reveal"><span>2</span><div><b>Connect</b><p>Your VPS over SSH.</p></div></li>
+    <li class="reveal"><span>3</span><div><b>Run</b><p>Every tool tells you if it's ready.</p></div></li>
+  </ol>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-head reveal"><h2>Questions</h2></div>
+  <div class="faq-list">
+    <details class="reveal"><summary>Do I need Docker?</summary><p>No. It works with your hosted server over SSH, on Linux or FreeBSD. Docker is only an optional local test setup.</p></details>
+    <details class="reveal"><summary>Will it work with my serverfiles?</summary><p>It supports the common public Metin2 serverfiles and clients. If something isn't supported, the app tells you instead of guessing.</p></details>
+    <details class="reveal"><summary>Is my data sent anywhere?</summary><p>No. The app only talks to your own server. No account, no telemetry.</p></details>
+    <details class="reveal"><summary>Can my GMs use it?</summary><p>Yes. Give each one a role, and every change they make is logged.</p></details>
+    <details class="reveal"><summary>What does it cost?</summary><p>The beta is free.</p></details>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="access" id="access">
+  <div class="access-card reveal">
+    <img src="assets/icon/icon-512.png" alt="" width="88" height="88">
+    <h2>Get early access</h2>
+    <p>Free during the beta. Windows 10 and 11.</p>
+    <a class="btn btn-big" href="#" id="beta-link">Join the beta</a>
+    <p class="fine">Link coming soon.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p><img src="assets/icon/icon-512.png" alt="" width="20" height="20"> Metin2 Multitool &middot; 2026</p>
+  <p class="fine">Metin2 is a trademark of its owners. Not affiliated with Webzen or Gameforge.</p>
+</footer>
+
+<a class="mobile-cta btn" href="#access">Get early access</a>
+
+<dialog id="lightbox" aria-label="Demo video">
+  <button class="close" type="button" aria-label="Close">&times;</button>
+  <video id="lightbox-video" controls playsinline></video>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

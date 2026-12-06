@@ -1,0 +1,725 @@
+{
+  "files": [
+    {
+      "path": "clips/01-live-server-sound.mp4",
+      "size": 1600968
+    },
+    {
+      "path": "clips/01-live-server.jpg",
+      "size": 81211
+    },
+    {
+      "path": "clips/01-live-server.mp4",
+      "size": 1219234
+    },
+    {
+      "path": "clips/01-live-server.webm",
+      "size": 1989711
+    },
+    {
+      "path": "clips/02-discord-bot-sound.mp4",
+      "size": 1508202
+    },
+    {
+      "path": "clips/02-discord-bot.jpg",
+      "size": 82803
+    },
+    {
+      "path": "clips/02-discord-bot.mp4",
+      "size": 1105976
+    },
+    {
+      "path": "clips/02-discord-bot.webm",
+      "size": 1728431
+    },
+    {
+      "path": "clips/03-app-tour-sound.mp4",
+      "size": 2542790
+    },
+    {
+      "path": "clips/03-app-tour.jpg",
+      "size": 50874
+    },
+    {
+      "path": "clips/03-app-tour.mp4",
+      "size": 1923043
+    },
+    {
+      "path": "clips/03-app-tour.webm",
+      "size": 1754752
+    },
+    {
+      "path": "clips/04-rmt-cheat-logs-sound.mp4",
+      "size": 1416765
+    },
+    {
+      "path": "clips/04-rmt-cheat-logs.jpg",
+      "size": 45877
+    },
+    {
+      "path": "clips/04-rmt-cheat-logs.mp4",
+      "size": 1038537
+    },
+    {
+      "path": "clips/04-rmt-cheat-logs.webm",
+      "size": 1578039
+    },
+    {
+      "path": "clips/05-economy-sound.mp4",
+      "size": 1019195
+    },
+    {
+      "path": "clips/05-economy.jpg",
+      "size": 44804
+    },
+    {
+      "path": "clips/05-economy.mp4",
+      "size": 732637
+    },
+    {
+      "path": "clips/05-economy.webm",
+      "size": 1037633
+    },
+    {
+      "path": "clips/06-item-watchlist-sound.mp4",
+      "size": 902427
+    },
+    {
+      "path": "clips/06-item-watchlist.jpg",
+      "size": 42111
+    },
+    {
+      "path": "clips/06-item-watchlist.mp4",
+      "size": 652464
+    },
+    {
+      "path": "clips/06-item-watchlist.webm",
+      "size": 977303
+    },
+    {
+      "path": "clips/07-item-shop-coins-sound.mp4",
+      "size": 807430
+    },
+    {
+      "path": "clips/07-item-shop-coins.jpg",
+      "size": 44162
+    },
+    {
+      "path": "clips/07-item-shop-coins.mp4",
+      "size": 564756
+    },
+    {
+      "path": "clips/07-item-shop-coins.webm",
+      "size": 875660
+    },
+    {
+      "path": "clips/08-player-timeline-sound.mp4",
+      "size": 1088926
+    },
+    {
+      "path": "clips/08-player-timeline.jpg",
+      "size": 45272
+    },
+    {
+      "path": "clips/08-player-timeline.mp4",
+      "size": 808983
+    },
+    {
+      "path": "clips/08-player-timeline.webm",
+      "size": 1202933
+    },
+    {
+      "path": "clips/09-backups-restore-sound.mp4",
+      "size": 1161959
+    },
+    {
+      "path": "clips/09-backups-restore.jpg",
+      "size": 48272
+    },
+    {
+      "path": "clips/09-backups-restore.mp4",
+      "size": 854827
+    },
+    {
+      "path": "clips/09-backups-restore.webm",
+      "size": 1243106
+    },
+    {
+      "path": "clips/10-security-check-sound.mp4",
+      "size": 1039400
+    },
+    {
+      "path": "clips/10-security-check.jpg",
+      "size": 40414
+    },
+    {
+      "path": "clips/10-security-check.mp4",
+      "size": 764652
+    },
+    {
+      "path": "clips/10-security-check.webm",
+      "size": 1148120
+    },
+    {
+      "path": "hero/hero-anim.webp",
+      "size": 2713530
+    },
+    {
+      "path": "hero/hero-bg.jpg",
+      "size": 39625
+    },
+    {
+      "path": "hero/hero-still.png",
+      "size": 282377
+    },
+    {
+      "path": "hero/hero.png",
+      "size": 338202
+    },
+    {
+      "path": "hero/loop.mp4",
+      "size": 1037732
+    },
+    {
+      "path": "hero/loop.webm",
+      "size": 3791826
+    },
+    {
+      "path": "icon/apple-touch-180.png",
+      "size": 30154
+    },
+    {
+      "path": "icon/favicon-32.png",
+      "size": 2210
+    },
+    {
+      "path": "icon/icon-512.png",
+      "size": 133163
+    },
+    {
+      "path": "icon/og.jpg",
+      "size": 44846
+    },
+    {
+      "path": "tools/asset-studio.png",
+      "size": 63770
+    },
+    {
+      "path": "tools/asset-studio.webp",
+      "size": 49694
+    },
+    {
+      "path": "tools/backups.png",
+      "size": 55474
+    },
+    {
+      "path": "tools/backups.webp",
+      "size": 48972
+    },
+    {
+      "path": "tools/cheat-detection.png",
+      "size": 287178
+    },
+    {
+      "path": "tools/cheat-detection.webp",
+      "size": 70404
+    },
+    {
+      "path": "tools/connections.png",
+      "size": 127743
+    },
+    {
+      "path": "tools/connections.webp",
+      "size": 31140
+    },
+    {
+      "path": "tools/crops/backups-list.png",
+      "size": 19168
+    },
+    {
+      "path": "tools/crops/backups-list.webp",
+      "size": 7872
+    },
+    {
+      "path": "tools/crops/cheat-findings.png",
+      "size": 130771
+    },
+    {
+      "path": "tools/crops/cheat-findings.webp",
+      "size": 121242
+    },
+    {
+      "path": "tools/crops/discord-setup.png",
+      "size": 62889
+    },
+    {
+      "path": "tools/crops/discord-setup.webp",
+      "size": 55072
+    },
+    {
+      "path": "tools/crops/economy-kpis.png",
+      "size": 15114
+    },
+    {
+      "path": "tools/crops/economy-kpis.webp",
+      "size": 5986
+    },
+    {
+      "path": "tools/crops/home-control.png",
+      "size": 41469
+    },
+    {
+      "path": "tools/crops/home-control.webp",
+      "size": 33780
+    },
+    {
+      "path": "tools/crops/itemshop-items.png",
+      "size": 37675
+    },
+    {
+      "path": "tools/crops/itemshop-items.webp",
+      "size": 33440
+    },
+    {
+      "path": "tools/crops/players-timeline.png",
+      "size": 23659
+    },
+    {
+      "path": "tools/crops/players-timeline.webp",
+      "size": 8572
+    },
+    {
+      "path": "tools/crops/security-results.png",
+      "size": 192094
+    },
+    {
+      "path": "tools/crops/security-results.webp",
+      "size": 174894
+    },
+    {
+      "path": "tools/database.png",
+      "size": 143831
+    },
+    {
+      "path": "tools/database.webp",
+      "size": 34110
+    },
+    {
+      "path": "tools/discord-bot.png",
+      "size": 149879
+    },
+    {
+      "path": "tools/discord-bot.webp",
+      "size": 35776
+    },
+    {
+      "path": "tools/dungeon-creator.png",
+      "size": 71068
+    },
+    {
+      "path": "tools/dungeon-creator.webp",
+      "size": 59206
+    },
+    {
+      "path": "tools/economy.png",
+      "size": 57758
+    },
+    {
+      "path": "tools/economy.webp",
+      "size": 49670
+    },
+    {
+      "path": "tools/events.png",
+      "size": 152559
+    },
+    {
+      "path": "tools/events.webp",
+      "size": 36492
+    },
+    {
+      "path": "tools/home.png",
+      "size": 132505
+    },
+    {
+      "path": "tools/home.webp",
+      "size": 30984
+    },
+    {
+      "path": "tools/item-editor.png",
+      "size": 60155
+    },
+    {
+      "path": "tools/item-editor.webp",
+      "size": 47328
+    },
+    {
+      "path": "tools/item-effects.png",
+      "size": 46489
+    },
+    {
+      "path": "tools/item-effects.webp",
+      "size": 33466
+    },
+    {
+      "path": "tools/item-shop.png",
+      "size": 144940
+    },
+    {
+      "path": "tools/item-shop.webp",
+      "size": 34406
+    },
+    {
+      "path": "tools/logs.png",
+      "size": 48729
+    },
+    {
+      "path": "tools/logs.webp",
+      "size": 45050
+    },
+    {
+      "path": "tools/map-builder.png",
+      "size": 47302
+    },
+    {
+      "path": "tools/map-builder.webp",
+      "size": 38750
+    },
+    {
+      "path": "tools/pack-manager.png",
+      "size": 42583
+    },
+    {
+      "path": "tools/pack-manager.webp",
+      "size": 32782
+    },
+    {
+      "path": "tools/patcher-builder.png",
+      "size": 43223
+    },
+    {
+      "path": "tools/patcher-builder.webp",
+      "size": 33444
+    },
+    {
+      "path": "tools/players.png",
+      "size": 70911
+    },
+    {
+      "path": "tools/players.webp",
+      "size": 70452
+    },
+    {
+      "path": "tools/proto-sync.png",
+      "size": 45841
+    },
+    {
+      "path": "tools/proto-sync.webp",
+      "size": 35286
+    },
+    {
+      "path": "tools/quest-builder.png",
+      "size": 66402
+    },
+    {
+      "path": "tools/quest-builder.webp",
+      "size": 53860
+    },
+    {
+      "path": "tools/remote-server.png",
+      "size": 142510
+    },
+    {
+      "path": "tools/remote-server.webp",
+      "size": 34372
+    },
+    {
+      "path": "tools/security-check.png",
+      "size": 311962
+    },
+    {
+      "path": "tools/security-check.webp",
+      "size": 75276
+    },
+    {
+      "path": "tools/spawn-manager.png",
+      "size": 49607
+    },
+    {
+      "path": "tools/spawn-manager.webp",
+      "size": 39288
+    },
+    {
+      "path": "tools/translations.png",
+      "size": 45230
+    },
+    {
+      "path": "tools/translations.webp",
+      "size": 37888
+    },
+    {
+      "path": "manifest.json",
+      "size": 14828
+    }
+  ],
+  "tools": [
+    {
+      "slug": "home",
+      "title": "Home",
+      "png": "tools/home.png",
+      "webp": "tools/home.webp"
+    },
+    {
+      "slug": "connections",
+      "title": "Connections",
+      "png": "tools/connections.png",
+      "webp": "tools/connections.webp"
+    },
+    {
+      "slug": "database",
+      "title": "Database",
+      "png": "tools/database.png",
+      "webp": "tools/database.webp"
+    },
+    {
+      "slug": "remote-server",
+      "title": "Remote Server",
+      "png": "tools/remote-server.png",
+      "webp": "tools/remote-server.webp"
+    },
+    {
+      "slug": "backups",
+      "title": "Backups",
+      "png": "tools/backups.png",
+      "webp": "tools/backups.webp"
+    },
+    {
+      "slug": "logs",
+      "title": "Logs",
+      "png": "tools/logs.png",
+      "webp": "tools/logs.webp"
+    },
+    {
+      "slug": "events",
+      "title": "Events",
+      "png": "tools/events.png",
+      "webp": "tools/events.webp"
+    },
+    {
+      "slug": "cheat-detection",
+      "title": "Cheat Detection",
+      "png": "tools/cheat-detection.png",
+      "webp": "tools/cheat-detection.webp"
+    },
+    {
+      "slug": "economy",
+      "title": "Economy",
+      "png": "tools/economy.png",
+      "webp": "tools/economy.webp"
+    },
+    {
+      "slug": "item-shop",
+      "title": "Item Shop",
+      "png": "tools/item-shop.png",
+      "webp": "tools/item-shop.webp"
+    },
+    {
+      "slug": "players",
+      "title": "Players",
+      "png": "tools/players.png",
+      "webp": "tools/players.webp"
+    },
+    {
+      "slug": "security-check",
+      "title": "Security Check",
+      "png": "tools/security-check.png",
+      "webp": "tools/security-check.webp"
+    },
+    {
+      "slug": "discord-bot",
+      "title": "Discord Bot",
+      "png": "tools/discord-bot.png",
+      "webp": "tools/discord-bot.webp"
+    },
+    {
+      "slug": "item-editor",
+      "title": "Item Editor",
+      "png": "tools/item-editor.png",
+      "webp": "tools/item-editor.webp"
+    },
+    {
+      "slug": "quest-builder",
+      "title": "Quest Builder",
+      "png": "tools/quest-builder.png",
+      "webp": "tools/quest-builder.webp"
+    },
+    {
+      "slug": "dungeon-creator",
+      "title": "Dungeon Creator",
+      "png": "tools/dungeon-creator.png",
+      "webp": "tools/dungeon-creator.webp"
+    },
+    {
+      "slug": "map-builder",
+      "title": "Map Builder",
+      "png": "tools/map-builder.png",
+      "webp": "tools/map-builder.webp"
+    },
+    {
+      "slug": "spawn-manager",
+      "title": "Spawn Manager",
+      "png": "tools/spawn-manager.png",
+      "webp": "tools/spawn-manager.webp"
+    },
+    {
+      "slug": "pack-manager",
+      "title": "Pack Manager",
+      "png": "tools/pack-manager.png",
+      "webp": "tools/pack-manager.webp"
+    },
+    {
+      "slug": "proto-sync",
+      "title": "Proto Sync",
+      "png": "tools/proto-sync.png",
+      "webp": "tools/proto-sync.webp"
+    },
+    {
+      "slug": "translations",
+      "title": "Translations",
+      "png": "tools/translations.png",
+      "webp": "tools/translations.webp"
+    },
+    {
+      "slug": "patcher-builder",
+      "title": "Patcher Builder",
+      "png": "tools/patcher-builder.png",
+      "webp": "tools/patcher-builder.webp"
+    },
+    {
+      "slug": "asset-studio",
+      "title": "Asset Studio",
+      "png": "tools/asset-studio.png",
+      "webp": "tools/asset-studio.webp"
+    },
+    {
+      "slug": "item-effects",
+      "title": "Item Effects",
+      "png": "tools/item-effects.png",
+      "webp": "tools/item-effects.webp"
+    }
+  ],
+  "hero": {
+    "animation": "hero/hero-anim.webp",
+    "still": "hero/hero-still.png",
+    "fps": 15
+  },
+  "sound_clips": [
+    "clips/01-live-server-sound.mp4",
+    "clips/02-discord-bot-sound.mp4",
+    "clips/03-app-tour-sound.mp4",
+    "clips/04-rmt-cheat-logs-sound.mp4",
+    "clips/05-economy-sound.mp4",
+    "clips/06-item-watchlist-sound.mp4",
+    "clips/07-item-shop-coins-sound.mp4",
+    "clips/08-player-timeline-sound.mp4",
+    "clips/09-backups-restore-sound.mp4",
+    "clips/10-security-check-sound.mp4"
+  ],
+  "tool_crops": [
+    {
+      "slug": "home-control",
+      "source": "tools/home.png",
+      "box": [
+        218,
+        136,
+        1198,
+        386
+      ],
+      "png": "tools/crops/home-control.png",
+      "webp": "tools/crops/home-control.webp"
+    },
+    {
+      "slug": "cheat-findings",
+      "source": "tools/cheat-detection.png",
+      "box": [
+        216,
+        230,
+        1198,
+        454
+      ],
+      "png": "tools/crops/cheat-findings.png",
+      "webp": "tools/crops/cheat-findings.webp"
+    },
+    {
+      "slug": "economy-kpis",
+      "source": "tools/economy.png",
+      "box": [
+        236,
+        140,
+        1200,
+        509
+      ],
+      "png": "tools/crops/economy-kpis.png",
+      "webp": "tools/crops/economy-kpis.webp"
+    },
+    {
+      "slug": "security-results",
+      "source": "tools/security-check.png",
+      "box": [
+        214,
+        196,
+        1200,
+        505
+      ],
+      "png": "tools/crops/security-results.png",
+      "webp": "tools/crops/security-results.webp"
+    },
+    {
+      "slug": "backups-list",
+      "source": "tools/backups.png",
+      "box": [
+        238,
+        170,
+        1198,
+        415
+      ],
+      "png": "tools/crops/backups-list.png",
+      "webp": "tools/crops/backups-list.webp"
+    },
+    {
+      "slug": "players-timeline",
+      "source": "tools/players.png",
+      "box": [
+        240,
+        282,
+        1194,
+        600
+      ],
+      "png": "tools/crops/players-timeline.png",
+      "webp": "tools/crops/players-timeline.webp"
+    },
+    {
+      "slug": "itemshop-items",
+      "source": "tools/item-shop.png",
+      "box": [
+        218,
+        158,
+        771,
+        349
+      ],
+      "png": "tools/crops/itemshop-items.png",
+      "webp": "tools/crops/itemshop-items.webp"
+    },
+    {
+      "slug": "discord-setup",
+      "source": "tools/discord-bot.png",
+      "box": [
+        214,
+        56,
+        887,
+        266
+      ],
+      "png": "tools/crops/discord-setup.png",
+      "webp": "tools/crops/discord-setup.webp"
+    }
+  ]
+}
